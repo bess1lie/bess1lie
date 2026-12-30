@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 204" width="960" height="204">
+  <title>Безопасность веба и API</title>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.3" fill="#344555"/>
+    </pattern>
+    <g id="layer" stroke-linejoin="round">
+      <path d="M0 0 104 -40 208 0 208 8 104 48 0 8Z" fill="#344555" stroke="#a2b8cc"/>
+      <path d="M0 0 104 -40 208 0 104 40Z" fill="#213141" stroke="#a2b8cc" stroke-width="2"/>
+      <path d="M26 0 104 -30 182 0 104 30Z" fill="none" stroke="#a2b8cc" stroke-dasharray="3 5"/>
+    </g>
+  </defs>
+  <rect width="960" height="204" rx="12" fill="#111820"/>
+  <rect x="510" width="450" height="204" fill="url(#grid)"/>
+  <path d="M44 66h36M44 58h24M44 50h12" stroke="#a2b8cc" stroke-width="4"/>
+  <path d="M579 62h61M848 134h62" stroke="#a2b8cc" stroke-width="2"/>
+  <circle cx="579" cy="62" r="5" fill="#a2b8cc"/>
+  <circle cx="910" cy="134" r="5" fill="#a2b8cc"/>
+  <g font-family="monospace" font-size="24" fill="#a2b8cc">
+    <text x="96" y="74" letter-spacing="3">BESS1LIE  /  АЛМАТЫ</text>
+  </g>
+  <text x="39" y="143" font-family="Arial, sans-serif" font-weight="bold" font-size="43" letter-spacing="-1.5" fill="#edf2f7">Безопасность веба и API</text>
+  <g transform="translate(640 62)">
+    <use href="#layer" y="72"/>
+    <use href="#layer" y="36"/>
+    <use href="#layer"/>
+    <path d="M79 0 104 -10 129 0 104 10Z" fill="#a2b8cc"/>
+    <path d="M104 40V120" stroke="#edf2f7" stroke-width="2" stroke-dasharray="4 5"/>
+  </g>
+</svg>
