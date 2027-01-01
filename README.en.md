@@ -19,6 +19,8 @@ I'm **Daniil**, an independent developer and information security student in Alm
 [**mutvera**](https://github.com/bess1lie/mutvera-public) is an early prototype I built to see whether Python tests catch broken security checks in FastAPI webhooks.
 It introduces controlled defects in isolated copies of a local project, runs the existing tests and shows which defects slipped through.
 
+Release candidate 0.1.0rc1 is available on `main`. A GitHub Release has yet to be published.
+
 ## 02 · Lab reports
 
 These reports use **training applications with fictional data**. Each explains what I verified, why it matters and how to fix it.
@@ -28,6 +30,7 @@ These reports use **training applications with fictional data**. Each explains w
 
 ## 03 · Open-source tools
 
-- [**apihunter**](https://github.com/bess1lie/apihunter) documents REST API behaviour and exports evidence for manual review.
-- [**gqlhunter**](https://github.com/bess1lie/gqlhunter) highlights GraphQL fields that warrant a closer look at access rules.
+- [**APIHunter**](https://github.com/bess1lie/apihunter) compares synthetic OpenAPI snapshots and opens saved SARIF in an offline viewer. Source version 2.0.0 is on `main`. The latest GitHub Release is v1.2.1.
+- [**GQLHunter**](https://github.com/bess1lie/gqlhunter) compares saved GraphQL snapshots in a synthetic demo. Source version 1.0.0 is on `main`. The latest GitHub Release is v0.3.0.
+- [**BugBountAI**](https://github.com/bess1lie/bugbountAI-public) presents a synthetic case, human review decisions and a redacted report in a local viewer. Source version 1.0.0 is on `main`.
 - [**bounthunt**](https://github.com/bess1lie/bounthunt) tracks changes to web assets within an approved scope.
